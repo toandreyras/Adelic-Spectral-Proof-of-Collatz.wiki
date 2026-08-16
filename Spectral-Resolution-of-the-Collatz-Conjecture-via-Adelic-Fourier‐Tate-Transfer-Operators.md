@@ -27,7 +27,7 @@ $$
 {} \text {where Eqs. (1.3)–(1.10) are novel.}
 $$
 
-#Collatzconjecture #AdelicHarmonicAnalysis FourierTateTransform #TransferOperator #SpectralGap #WeightedSobolevSpaces #ArtinProductFormula
+#Collatzconjecture #AdelicHarmonicAnalysis FourierTateTransform #TransferOperator #SpectralGap #WeightedSobolevSpaces #ArtinProductFormula #AdelicSpectralProofofCollatz
 
 ## Licensing
 The source code and mathematical formulas in this repository are licensed under the MIT License. 
