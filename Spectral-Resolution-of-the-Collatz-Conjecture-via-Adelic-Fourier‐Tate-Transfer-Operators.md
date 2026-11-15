@@ -30,5 +30,4 @@ $$
 #Collatzconjecture #AdelicHarmonicAnalysis FourierTateTransform #TransferOperator #SpectralGap #WeightedSobolevSpaces #ArtinProductFormula #AdelicSpectralProofofCollatz
 
 ## Licensing
-The source code and mathematical formulas in this repository are licensed under the MIT License. 
-The text content is licensed under the CC BY-NC 4.0 License.
+The source code and mathematical formulas in this repository are licensed under the GNU Affero General Public License v3 (AGPL-3.0). The text content is licensed under the CC BY-NC 4.0 License.
